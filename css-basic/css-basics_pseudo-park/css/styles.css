@@ -18,17 +18,17 @@
   overflow: hidden;
   border-radius: 8px;
   background-color: lightgoldenrodyellow;
+  font-size: 32px;
 }
 
-.animal {
-  padding: 16px;
+
 
   /*
     The animals are very small.
     The size of the emojis is controlled via the font size.
     Set the font size to 32px.
   */
-}
+
 
 /*
   The giraffe is afraid of the crocodile and the dino.
@@ -37,7 +37,13 @@
 
   💡 Select the animals by their class names and use the text-align property.
 */
+.animal-giraffe {
+  text-align: center;
+}
 
+.animal-dino {
+  text-align: right;
+}
 /* 
   The animals want some color! 🎨
   When the mouse hovers over an animal, change the background color.
@@ -46,4 +52,18 @@
    - The dino is a huge fan of lightsalmon.
 
   💡 You'll need to use a pseudo-class selector for each animal.
+
 */
+
+
+.animal-crocodile:hover {
+  background-color: lightblue;
+}
+
+.animal-giraffe:hover {
+  background-color: lightgreen;
+}
+
+.animal-dino:hover {
+  background-color: lightsalmon;
+}
