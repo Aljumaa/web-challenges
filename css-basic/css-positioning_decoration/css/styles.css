@@ -44,7 +44,7 @@ position: relative;
   border-radius: 16px;
   rotate: -15deg;
   position: absolute;
-  z-index: 10;
+  z-index: -1;
 }
 
 .blob-2 {
@@ -60,5 +60,5 @@ position: relative;
   border-radius: 999px;
   rotate: 280deg;
   position: absolute;
-  z-index: 20;
+  z-index: -1;
 }
