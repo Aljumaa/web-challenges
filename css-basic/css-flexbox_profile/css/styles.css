@@ -26,7 +26,6 @@ h2 {
   border: solid #3f0097 1px;
   max-width: 50%;
   align-self: center;
-
 }
 
 .tech-stack__list {
@@ -45,7 +44,7 @@ h2 {
   border-radius: 10px;
 }
 
-.profile{
+.profile {
   display: flex;
   flex-direction: column;
 }
